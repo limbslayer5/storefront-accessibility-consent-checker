@@ -1,0 +1,50 @@
+.sfacc-admin {
+	max-width: 70rem;
+}
+
+.sfacc-admin > p {
+	max-width: 80ch;
+	font-size: 0.9375rem;
+}
+
+.sfacc-admin > form {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin: 1.5rem 0;
+	padding: 1rem;
+	border: 1px solid #c3c4c7;
+	background: #fff;
+}
+
+.sfacc-admin label {
+	font-weight: 600;
+}
+
+.sfacc-admin select {
+	max-width: min(100%, 30rem);
+}
+
+.sfacc-admin .sfacc-review {
+	margin-block: 1.5rem;
+	padding-block: 0.5rem 1rem;
+	border-top: 1px solid #c3c4c7;
+}
+
+.sfacc-admin .sfacc-review a {
+	display: inline-block;
+	margin-inline-end: 1rem;
+	padding-block: 0.5rem;
+}
+
+/* Preserve layout for computed-style checks while keeping the frame offscreen. */
+.sfacc-admin .sfacc-snapshot {
+	position: fixed;
+	top: 0;
+	left: -10000px;
+	width: 1280px;
+	height: 900px;
+	border: 0;
+	pointer-events: none;
+}
